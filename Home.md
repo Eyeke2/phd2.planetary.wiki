@@ -45,4 +45,5 @@ Focus: Utilize the Star Profile Window for fine-tuning. Toggle between 'RADIUS' 
 
 ### Calibration and Guiding
 PHD2 Calibration: With a stable detection (indicated by a steady green circle around the Sun), proceed to calibrate PHD2. Access advanced settings via the 'Brain' icon, adjust as needed, and initiate calibration with a Shift-click on the "Begin Guiding" button.
+
 Start Autoguiding: Following successful calibration, you're ready to begin autoguiding on the Sun.
