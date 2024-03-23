@@ -3,7 +3,7 @@ While starting planetary autoguiding with rough polar alignment is feasible, we 
 ## Initial Setup: Begin with a rough polar alignment.
 Use Guiding Assistant: Activate the GA tool in PHD2 to assess your current alignment's RA and DEC drift slopes.
 
-Adjust Mount: Slightly adjust your mount's altitude (ALT) and azimuth (AZ) knobs based on the GA's feedback. Note whether turning the knobs clockwise (CW) or counterclockwise (CCW) improves or worsens the slopes.
+Adjust Mount: Slightly adjust your mount's altitude (ALT) and azimuth (AZ) knobs based on the GA's feedback. Note whether turning the knobs clockwise (CW) or counterclockwise (CCW) improves or worsens the slopes. Don't adjust ALT/AZ knobs while GA is active.
 
 Iterate for Perfection: Aim to make the RA and DEC drift slopes as horizontal as possible through repeated adjustments and GA checks. Each iteration should take about a minute.
 
