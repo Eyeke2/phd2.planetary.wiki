@@ -27,7 +27,7 @@ Adjust Min/Max Radii: Set the Min Radius slightly smaller (5-10 pixels less) and
 
 Edge Threshold: Increase to the maximum stable value where the green circle closely matches the Sun's edges. Optionally, enable "Display Internal Edges/Features" to refine this adjustment.
 
-Focus: Utilize the Star Profile Window for fine-tuning. Toggle between 'RADIUS' and 'SHARPNESS' displays to maximize SHARPNESS by clicking on the label.
+Focus: Utilize the Star Profile Window for fine-tuning. Toggle (by clicking on the label) between 'RADIUS' and 'SHARPNESS' displays to maximize SHARPNESS by adjusting the focusing knob of your guide scope.
 
 ## Calibration and Guiding
 PHD2 Calibration: With a stable detection (indicated by a steady green circle around the Sun), proceed to calibrate PHD2. Access advanced settings via the 'Brain' icon, adjust as needed, and initiate calibration with a Shift-click on the "Begin Guiding" button.
