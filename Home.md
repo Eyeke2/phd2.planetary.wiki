@@ -35,7 +35,7 @@ Adjust Camera Settings: Modify exposure and gain to achieve a clear, non-overexp
 
 Camera Gain: Note that PHD2's camera gain range is normalized (0-100), differing from the physical gain values specified by manufacturers.
 
-Time Lapse: If using short exposures, adjust Time Lapse (ms) so the total cycle (exposure + time lapse) approximates 2-5 seconds, aligning with standard astrophotography guidance frequency.
+Time Lapse: If using short exposures, adjust Time Lapse (ms) so the total cycle (exposure + time lapse) approximates 2-5 seconds, aligning with standard astrophotography guiding frequency.
 
 Adjust Min/Max Radii: Set the Min Radius slightly smaller (5-10 pixels less) and the Max Radius slightly larger (5-10 pixels more) than the actual Sun's radius.
 
