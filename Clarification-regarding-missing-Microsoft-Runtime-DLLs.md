@@ -11,4 +11,5 @@ Therefore, the best solution to resolve these problems is to install the the Mic
 [Latest Microsoft Visual C++ Redistributable Versions](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170)
 
 **vcomp140.dll** - installed by the Microsoft Visual C++ Redistributable for Visual Studio 2015, 2017, and 2019. The number 140 in the name corresponds to Visual Studio 2015's internal version code (14.0), but Microsoft decided to use the same runtime for Visual Studio 2017 (version 15.x) and Visual Studio 2019 (version 16.x) to maintain binary compatibility across these versions. This DLL is typically associated with the OpenMP library for parallel programming in C++.
+
 **msvcr120.dll** - installed by the Microsoft Visual C++ Redistributable Packages for Visual Studio 2013. The number 120 corresponds to Visual Studio 2013's internal version code (12.0). This DLL is the C runtime library for Visual Studio 2013.
