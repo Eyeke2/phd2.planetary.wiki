@@ -4,4 +4,5 @@
 - [Managing Cloud Cover and Totality with PAUSE RESUME](Managing-Cloud-Cover-and-Totality-with-PAUSE-RESUME)
 - [Clarification Regarding Missing Microsoft Runtime DLLs](Clarification-regarding-missing-Microsoft-Runtime-DLLs)
 - [Standard Disclaimer for PHD2 Custom Version](Standard-Disclaimer-for-PHD2-Custom-Version)
+- [Using Enhanced Camera Simulator for Practicing and Testing Planetary Detection](Using-Enhanced-Camera-Simulator-for-Practicing-and-Testing-Planetary-Detection)
 - [Useful Resources and Links](Useful-Resources-and-Links)
