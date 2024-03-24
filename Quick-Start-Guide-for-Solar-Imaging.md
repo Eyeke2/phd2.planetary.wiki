@@ -29,6 +29,9 @@ Adjust **Min/Max Radii**: Set the Min Radius slightly smaller (5-10 pixels less)
 
 Focus: Utilize the Star Profile Window for fine-tuning. Toggle (by clicking on the label) between 'RADIUS' and 'SHARPNESS' displays to maximize SHARPNESS by adjusting the focusing knob of your guide scope.
 
+![image](https://github.com/Eyeke2/phd2.planetary/assets/152005569/17066a8d-87c9-46f4-babc-250a48aebde6)
+![image](https://github.com/Eyeke2/phd2.planetary/assets/152005569/49f15131-6d71-403a-8057-82ff66a11ba8)
+
 ## Calibration and Guiding
 PHD2 Calibration: With a stable detection (indicated by a steady green circle around the Sun), proceed to calibrate PHD2. Access advanced settings via the 'Brain' icon, adjust as needed, and initiate calibration with a Shift-click on the "Begin Guiding" button.
 
