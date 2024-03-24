@@ -19,13 +19,13 @@ Tracking Rate: Verify your mount is tracking at the Solar rate.
 
 Adjust Camera Settings: Modify exposure and gain to achieve a clear, non-overexposed view. Focus until sunspots are visible. For alternative focusing methods, temporarily switch to software like SharpCap, then revert to PHD2 once focused.
 
-Camera Gain: Note that PHD2's camera gain range is normalized (0-100), differing from the physical gain values specified by manufacturers.
+**Camera Gain**: Note that PHD2's camera gain range is normalized (0-100), differing from the physical gain values specified by manufacturers.
 
-Time Lapse: If using short exposures, adjust Time Lapse (ms) so the total cycle (exposure + time lapse) approximates 2-5 seconds, aligning with standard astrophotography guiding frequency.
+**Time Lapse (ms)**: If using short exposures, adjust Time Lapse (ms) so the total cycle (exposure + time lapse) approximates 2-5 seconds, aligning with standard astrophotography guiding frequency.
 
-Adjust Min/Max Radii: Set the Min Radius slightly smaller (5-10 pixels less) and the Max Radius slightly larger (5-10 pixels more) than the actual Sun's radius.
+Adjust **Min/Max Radii**: Set the Min Radius slightly smaller (5-10 pixels less) and the Max Radius slightly larger (5-10 pixels more) than the actual Sun's radius.
 
-Edge Threshold: Increase to the maximum stable value where the green circle closely matches the Sun's edges. Optionally, enable "Display Internal Edges/Features" to refine this adjustment.
+**Edge Threshold**: Increase to the maximum stable value where the green circle closely matches the Sun's edges. Optionally, enable "Display Internal Edges/Features" to refine this adjustment.
 
 Focus: Utilize the Star Profile Window for fine-tuning. Toggle (by clicking on the label) between 'RADIUS' and 'SHARPNESS' displays to maximize SHARPNESS by adjusting the focusing knob of your guide scope.
 
