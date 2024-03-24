@@ -2,4 +2,5 @@
 - [Quick Start Guide for Solar Imaging](Quick-Start-Guide-for-Solar-Imaging)
 - [Fine‐Tuning Polar Alignment](Fine‐Tuning-Polar-Alignment)
 - [Managing Cloud Cover and Totality with PAUSE RESUME](Managing-Cloud-Cover-and-Totality-with-PAUSE-RESUME)
+- [Clarification Regarding Missing Microsoft Runtime DLLs](Clarification-regarding-missing-Microsoft-Runtime-DLLs)
 - [Useful Resources and Links](Useful-Resources-and-Links)
