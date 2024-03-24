@@ -1,4 +1,6 @@
-There is a standard PHD2 feature that allows users to create and manage separate profiles for different guiding sessions, such as planetary guiding and night-time star guiding.
+It is recommended to install the custom PHD2 version for Planetary Guiding in a separate folder from your standard PHD2 installation. This setup enables you to swiftly revert to the standard version of PHD2 should you encounter any issues with the custom variant. Although the custom PHD2 version encompasses all features of the standard PHD2 software and is equally effective for star guiding, this precaution serves as a safeguard and a convenient fallback option.
+
+Furthermore, there is a standard PHD2 feature that allows users to create and manage separate profiles for different guiding sessions, such as planetary guiding and night-time star guiding.
 
 By using the command line parameter -i [instance number] in the PHD2 application shortcut, you can effectively run separate instances of the application, each with its own set of configurations. For instance, specifying -i 2 launches a second instance of PHD2, enabling it to operate with its unique settings for variables like exposure times, delays, algorithm settings, equipment profiles, and window positions.
 
