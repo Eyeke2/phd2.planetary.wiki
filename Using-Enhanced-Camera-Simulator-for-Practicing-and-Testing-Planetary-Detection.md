@@ -6,7 +6,7 @@ The **Mount Dynamics** option within the simulator has been optimized for use wi
 
 Users will find that when the **Mount Dynamics** feature is activated in conjunction with the **Tracking** feature of the Mount Simulator, they can fully engage in simulated calibration and guiding exercises. This setup provides a valuable tool for users to practice and perfect their guiding strategies without the need for actual hardware.
 
-## Streamlined Usability for Image-Based Simulation
+### Streamlined Usability for Image-Based Simulation
 For those utilizing image files for camera simulation, a new level of convenience has been introduced with the **Recenter** button. Found in the Camera Simulator control dialog, this feature restores the original position of a simulated image that has drifted out of the frame, bringing it back into view with a single click. This enhancement simplifies the process of adjusting images during simulation, ensuring a seamless experience when training or testing guiding scenarios.
 
 Please note that when **Mount Dynamics** is turned off, or if **Tracking** is not enabled in the Mount Simulator, the guiding and calibration functionality will not operate. The **Recenter** button ensures that users maintain control over the simulated environment, even if the image drifts outside the visible frame.
