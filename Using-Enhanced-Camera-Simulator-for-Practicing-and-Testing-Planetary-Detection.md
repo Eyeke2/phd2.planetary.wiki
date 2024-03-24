@@ -8,6 +8,8 @@ The **Mount Dynamics** option within the simulator has been optimized for use wi
 
 Users will find that when the **Mount Dynamics** feature is activated in conjunction with the **Tracking** feature of the Mount Simulator, they can fully engage in simulated calibration and guiding exercises. This setup provides a valuable tool for users to practice and perfect their guiding strategies without the need for actual hardware.
 
+![image](https://github.com/Eyeke2/phd2.planetary/assets/152005569/ec23e0be-c030-4462-80d4-2240911a914c)
+
 ### Streamlined Usability for Image-Based Simulation
 For those utilizing image files for camera simulation, a new level of convenience has been introduced with the **Recenter** button. Found in the Camera Simulator control dialog, this feature restores the original position of a simulated image that has drifted out of the frame, bringing it back into view with a single click. This enhancement simplifies the process of adjusting images during simulation, ensuring a seamless experience when training or testing guiding scenarios.
 
