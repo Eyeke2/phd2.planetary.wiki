@@ -2,4 +2,4 @@
 - [Quick Start Guide for Solar Imaging](wiki/Quick-Start-Guide-for-Solar-Imaging)
 - [Fine‐Tuning Polar Alignment](wiki/Fine‐Tuning-Polar-Alignment)
 - [Managing Cloud Cover and Totality with PAUSE RESUME](wiki/Managing-Cloud-Cover-and-Totality-with-PAUSE-RESUME)
-- [Useful Resources and Links](wiki/Useful-links-and-resources)
+- [Useful Resources and Links](wiki/Useful-resources-and-links)
