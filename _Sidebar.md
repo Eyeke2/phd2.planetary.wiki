@@ -6,4 +6,5 @@
 - [Selecting SHARPNESS or RADIUS Metrics in Star Profile Window](Selecting-SHARPNESS-or-RADIUS-Metrics-in-Star-Profile-Window)
 - [Managing Cloud Cover and Totality with PAUSE RESUME](Managing-Cloud-Cover-and-Totality-with-PAUSE-RESUME)
 - [Using Enhanced Camera Simulator for Practicing and Testing Planetary Detection](Using-Enhanced-Camera-Simulator-for-Practicing-and-Testing-Planetary-Detection)
+- [Creating Separate Profiles for Planetary and Standard PHD2 Versions](Creating-Separate-Profiles-for-Planetary-and-Standard-PHD2-Versions)
 - [Useful Resources and Links](Useful-Resources-and-Links)
