@@ -39,3 +39,5 @@ PHD2 Calibration: With a stable detection (indicated by a steady green circle ar
 ![image](https://github.com/Eyeke2/phd2.planetary/assets/152005569/751d8d77-5f67-4699-af8f-87c5abcba74c)
 
 Start Autoguiding: Following successful calibration, you're ready to begin autoguiding on the Sun.
+
+![image](https://github.com/Eyeke2/phd2.planetary/assets/152005569/497f7b3f-7356-49c7-b379-9e55140a7b25)
