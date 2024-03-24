@@ -1,0 +1,1 @@
+It's now possible to toggle between measured planetary radius and image sharpness metrics by clicking on the label reading 'SHARPNESS' or 'RADIUS' label in Star Profile window. Sharpness measurement is always enabled in the surface features tracking mode. The sharpness metrics can serve as a valuable visual aid for adjusting the focus of your guide scope.
