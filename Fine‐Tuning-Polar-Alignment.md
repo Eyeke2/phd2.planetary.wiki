@@ -12,4 +12,4 @@ By refining your polar alignment, you not only improve the accuracy of autoguidi
 
 <img width="1035" alt="image" src="https://github.com/Eyeke2/phd2.planetary/assets/152005569/2eb656cd-20a7-4e88-bb1c-af738b96c6f2">
 
-The goal of repeated GA iterations is to reduce both the RA and DEC Drift Rates (marked by red) as much as possible and therefore to reduce slopes of RA and Dec trendlines in the History graph as shown in figure above.
+The goal of repeated GA iterations is to reduce both the RA and DEC Drift Rates (marked by red) as much as possible and therefore to reduce slopes of RA and Dec trendlines in the History graph as shown in figure above. Make sure to enable **Trendlines** checkbox in the History Graph at its left side.
