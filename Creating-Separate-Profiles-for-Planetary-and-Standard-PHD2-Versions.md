@@ -1,0 +1,7 @@
+There is a standard PHD2 feature that allows users to create and manage separate profiles for different guiding sessions, such as planetary guiding and night-time star guiding.
+
+By using the command line parameter -i [instance number] in the PHD2 application shortcut, you can effectively run separate instances of the application, each with its own set of configurations. For instance, specifying -i 2 launches a second instance of PHD2, enabling it to operate with its unique settings for variables like exposure times, delays, algorithm settings, equipment profiles, and window positions.
+
+This functionality is especially advantageous for astrophotographers who switch between planetary and star guiding. It allows for easy transitioning between sessions without the need to manually adjust settings each time. Simply use a different instance number (1 is the default for the primary instance) to maintain multiple, independent sets of configurations that cater to your specific observing needs.
+
+Leveraging this feature can significantly streamline and enhance your astrophotography experience by keeping your planetary and star guiding environments distinct and readily accessible.
