@@ -5,3 +5,5 @@ By using the command line parameter -i [instance number] in the PHD2 application
 This functionality is especially advantageous for astrophotographers who switch between planetary and star guiding. It allows for easy transitioning between sessions without the need to manually adjust settings each time. Simply use a different instance number (1 is the default for the primary instance) to maintain multiple, independent sets of configurations that cater to your specific observing needs.
 
 Leveraging this feature can significantly streamline and enhance your astrophotography experience by keeping your planetary and star guiding environments distinct and readily accessible.
+
+![image](https://github.com/Eyeke2/phd2.planetary/assets/152005569/38c53628-3bb9-42b1-8729-e32b38dd24d9)
