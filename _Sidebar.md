@@ -2,7 +2,7 @@
 - [Standard Disclaimer for PHD2 Custom Version](Standard-Disclaimer-for-PHD2-Custom-Version)
 - [Creating Separate Profiles for Planetary and Standard PHD2 Versions](Creating-Separate-Profiles-for-Planetary-and-Standard-PHD2-Versions)
 - [Clarification Regarding Missing Microsoft Runtime DLLs](Clarification-regarding-missing-Microsoft-Runtime-DLLs)
-- [Quick Start Guide for Solar Guiding](Quick-Start-Guide-for-Solar-Imaging)
+- [Quick Start Guide for Solar Guiding](Quick-Start-Guide-for-Solar-Guiding)
 - [Fine‐Tuning Polar Alignment](Fine‐Tuning-Polar-Alignment)
 - [Selecting SHARPNESS or RADIUS Metrics in Star Profile Window](Selecting-SHARPNESS-or-RADIUS-Metrics-in-Star-Profile-Window)
 - [Managing Cloud Cover and Totality with PAUSE RESUME](Managing-Cloud-Cover-and-Totality-with-PAUSE-RESUME)
