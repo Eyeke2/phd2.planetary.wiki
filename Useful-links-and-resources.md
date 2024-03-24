@@ -1,0 +1,1 @@
+[Polar Alignment Using Our Sun. Basics from mount setup to finish](https://www.youtube.com/watch?v=INJrmqZoRbI)
