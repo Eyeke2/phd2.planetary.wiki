@@ -1,5 +1,7 @@
 One of the highlights of this custom PHD2 release is the enhanced functionality of the ASCOM camera simulator. Users can engage in a hands-on experience with the new features without the immediate need for hardware. This simulator allows for the practice and fine-tuning of planetary detection parameters to achieve optimal results before applying these settings in the field.
 
+![image](https://github.com/Eyeke2/phd2.planetary/assets/152005569/1d2a1f0e-8d54-4275-a726-892107482b5d)
+
 The upgraded Camera Simulator includes an option to emulate mount dynamics. This addition enables users to perform guiding calibration and test guiding performance using simulated RA/DEC drift and Periodic Error (PE), all within the comfort of your own environment and using your own captured images.
 
 The **Mount Dynamics** option within the simulator has been optimized for use with the Mount Simulator when tracking function is enabled. This combination offers a realistic environment to simulate and refine mount calibration and guiding procedures.
