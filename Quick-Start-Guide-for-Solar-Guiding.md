@@ -25,7 +25,7 @@ Adjust Camera Settings: Modify exposure and gain to achieve a clear, non-overexp
 
 Adjust **Min/Max Radii**: Set the Min Radius slightly smaller (5-10 pixels less) and the Max Radius slightly larger (5-10 pixels more) than the actual Sun's radius.
 
-**Edge Threshold**: Increase to the maximum stable value where the green circle closely matches the Sun's edges. Optionally, enable "Display Internal Edges/Features" to refine this adjustment. When the signal strength is high, it's beneficial to use higher Edge Threshold values. Conversely, in conditions of reduced signal strength, such as under cloud cover or approaching totality, lower Edge Threshold values may be more effective.
+**Edge Detection Threshold**: Increase to the maximum stable value where the green circle closely matches the Sun's edges. Optionally, enable "Display Internal Edges/Features" to refine this adjustment. When the signal strength is high, it's beneficial to use higher Edge Detection Threshold values. Conversely, in conditions of reduced signal strength, such as under cloud cover or approaching totality, lower Edge Detection Threshold values may be more effective.
 
 Focus: Utilize the Star Profile Window for fine-tuning. Toggle (by clicking on the label) between 'RADIUS' and 'SHARPNESS' displays to maximize SHARPNESS by adjusting the focusing knob of your guide scope.
 
