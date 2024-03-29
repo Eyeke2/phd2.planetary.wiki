@@ -13,9 +13,9 @@ Software Setup: Connect your camera and mount drivers in PHD2. Start looping exp
 ## Finding and Focusing the Sun
 Point Your Scope: Aim your telescope at the Sun, making sure it's safely filtered. To enhance pointing accuracy, especially important for post-meridian flip, star-sync your telescope with the Sun or your chosen planetary body while it's centered in the main scope's field of view. This synchronization helps in minimizing errors and adjustment times after the meridian flip.
 
-Planetary Tracking: In PHD2, navigate to and enable the Planetary Tracking tool.
+**Planetary Tracking**: In PHD2, navigate to and enable the Planetary Tracking tool.
 
-Tracking Rate: Verify your mount is tracking at the Solar rate.
+**Tracking Rate**: Verify your mount is tracking at the Solar rate.
 
 Adjust Camera Settings: Modify exposure and gain to achieve a clear, non-overexposed view. Focus until sunspots are visible. For alternative focusing methods, temporarily switch to software like SharpCap, then revert to PHD2 once focused.
 
