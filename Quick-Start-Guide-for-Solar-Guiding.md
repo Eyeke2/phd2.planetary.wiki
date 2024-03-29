@@ -11,7 +11,7 @@ Hardware Profile: Ensure the correct focal length and camera pixel size are set 
 Software Setup: Connect your camera and mount drivers in PHD2. Start looping exposures to find the Sun in the PHD2 field of view.
 
 ## Finding and Focusing the Sun
-Point Your Scope: Aim your telescope at the Sun, making sure it's safely filtered.
+Point Your Scope: Aim your telescope at the Sun, making sure it's safely filtered. To enhance pointing accuracy, especially important for post-meridian flip, star-sync your telescope with the Sun or your chosen planetary body while it's centered in the main scope's field of view. This synchronization helps in minimizing errors and adjustment times after the meridian flip.
 
 Planetary Tracking: In PHD2, navigate to and enable the Planetary Tracking tool.
 
