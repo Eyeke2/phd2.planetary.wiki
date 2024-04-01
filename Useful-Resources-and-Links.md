@@ -5,3 +5,5 @@
 [Field of View Calculator](https://astronomy.tools/calculators/field_of_view)
 
 [Orion Deluxe Mini 50mm Guide Scope with Helical Focuser](https://www.telescope.com/Orion-Deluxe-Mini-50mm-Guide-Scope-with-Helical-Focuser/p/102417.uts)
+
+![Single frame captured in PHD2 using Player One Mars-II mono camera and 162mm Orion Guide scope (pixel size = 2.9 microns)](https://github.com/Eyeke2/phd2.planetary/releases/download/v2.6.13-planet.dev7.rc4/sun-162mm.tif)
