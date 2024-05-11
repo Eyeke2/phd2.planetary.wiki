@@ -14,4 +14,4 @@ Therefore, the best solution to resolve these problems is to install the the Mic
 
 **msvcr120.dll** - installed by the Microsoft Visual C++ Redistributable Packages for Visual Studio 2013. The number 120 corresponds to Visual Studio 2013's internal version code (12.0). This DLL is the C runtime library for Visual Studio 2013.
 
-Note: since PHD2 is a 32-bit application, it is essential to install the 32-bit (x86) version of the Microsoft Visual C++ Redistributable packages, even if you are running on a 64-bit Windows system.
+Since PHD2 is a 32-bit application, it is essential to install the 32-bit (x86) version of the Microsoft Visual C++ Redistributable packages, even if you are running on a 64-bit Windows system.
