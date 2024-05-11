@@ -6,6 +6,8 @@ I've decided not to include them as part of the installation package for the fol
 * Security: Providing a DLL separately can pose a security risk if the file becomes outdated and is not updated with security patches that would be included in the official redistributable package.
 * Dependencies: There may be other dependencies that the DLL requires which are included in the full redistributable package.
 
+Since PHD2 is a 32-bit application, it is essential to install the 32-bit (x86) version of the Microsoft Visual C++ Redistributable packages, even if you are running on a 64-bit Windows system.
+
 Therefore, the best solution to resolve these problems is to install the the Microsoft Visual C++ Redistributable packages directly from Microsoft Website. For your convenience, I'm providing the link below:
 
 [Latest Microsoft Visual C++ Redistributable Versions](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170)
