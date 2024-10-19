@@ -35,6 +35,8 @@ Focus: Utilize the Star Profile Window for fine-tuning. Toggle (by clicking on t
 ## Calibration and Guiding
 PHD2 Calibration: With a stable detection (indicated by a steady green circle around the Sun), proceed to calibrate PHD2. Access advanced settings via the 'Brain' icon, adjust as needed, and initiate calibration with a Shift-click on the "Begin Guiding" button.
 
+PHD2 calibration is essential before guiding because it allows the software to accurately map how your telescope mount responds to guiding commands. During calibration, PHD2 determines the necessary adjustments for both right ascension and declination, accounting for factors like gear ratios and mount mechanics. This ensures precise tracking, minimizes drift and errors, and enhances the overall quality of your astrophotography by keeping celestial objects steady during long periods of time.
+
 ![image](https://github.com/Eyeke2/phd2.planetary/assets/152005569/dcdf3863-edbc-4c31-9619-882624128ddb)
 ![image](https://github.com/Eyeke2/phd2.planetary/assets/152005569/751d8d77-5f67-4699-af8f-87c5abcba74c)
 
