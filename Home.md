@@ -2,8 +2,8 @@ Welcome to the PHD2 Planetary Guiding Extension Wiki! This documentation aims to
 
 ## Features
 
-* Planetary Tracking Modes: Enhances PHD2 by adding specialized autoguiding capabilities for larger celestial bodies such as the Sun, Moon, and planets.
+* Planetary Tracking Mode: Enhances PHD2 by adding specialized autoguiding capabilities for larger celestial bodies such as the Sun, Moon, and planets.
 * Full Planetary Disk Detection Mode: Enables autoguiding based on the full disk or crescent shapes of solar, lunar, and planetary objects, facilitating accurate tracking.
-* Surface Features Detection (Optional): Offers advanced guiding precision on solar, lunar, and planetary bodies, particularly beneficial at high focal lengths.
+* Surface Features Detection Mode: Offers advanced guiding precision on solar, lunar, and planetary bodies, particularly beneficial at high focal lengths.
 
 Explore this wiki to get started, understand each feature, and optimize your astrophotography setup.
