@@ -1,4 +1,6 @@
-Welcome to the PHD2 Solar and Planetary Guiding Extension Wiki! This documentation aims to provide users with detailed information on the extension's features, options, and the recommended workflow for solar, lunar, and planetary imaging. Designed to enhance the PHD2 guiding software, this extension is perfect for astrophotographers looking to maintain celestial objects centered in their field of view during long observation sessions.
+Welcome to the PHD2 Solar and Planetary Guiding Extension Wiki! This documentation aims to provide users with detailed information on the extension's features, options, and the recommended workflow for solar, lunar, and planetary imaging. Designed to enhance the PHD2 guiding software, this extension is perfect for astrophotographers looking to maintain celestial objects centered in their field of view during long observation sessions. 
+
+* Note: This version is currently available only for the Windows platform.
 
 ## Features
 
