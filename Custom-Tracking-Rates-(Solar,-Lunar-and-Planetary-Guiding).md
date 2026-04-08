@@ -9,7 +9,7 @@ The Custom Tracking Rates feature allows PHD2 to apply precise RA and Dec tracki
 
 This feature provides a clearer and more flexible alternative to the built in Comet Tool, while improving tracking accuracy for non stellar targets.
 
-<img width="218" height="385" alt="image" src="https://github.com/user-attachments/assets/703dc94c-b589-4a82-8b71-a3c490e4242d" />
+<img width="436" height="769" alt="image" src="https://github.com/user-attachments/assets/703dc94c-b589-4a82-8b71-a3c490e4242d" />
 
 ## Why use custom tracking rates
 
