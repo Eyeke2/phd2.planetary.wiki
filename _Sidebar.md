@@ -7,5 +7,5 @@
 - [Selecting SHARPNESS or RADIUS Metrics in Star Profile Window](Selecting-SHARPNESS-or-RADIUS-Metrics-in-Star-Profile-Window)
 - [Managing Cloud Cover and Totality with PAUSE RESUME](Managing-Cloud-Cover-and-Totality-with-PAUSE-RESUME)
 - [Using Enhanced Camera Simulator for Practicing and Testing Planetary Detection](Using-Enhanced-Camera-Simulator-for-Practicing-and-Testing-Planetary-Detection)
-- [Custom-Tracking-Rates-(Solar,-Lunar-and-Planetary-Guiding))
+- [New: Custom Tracking Rates](Custom-Tracking-Rates-(Solar,-Lunar-and-Planetary-Guiding))
 - [Useful Resources and Links](Useful-Resources-and-Links)
