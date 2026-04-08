@@ -43,12 +43,6 @@ Use for:
 * Lunar imaging (full disk, detail, mosaics)
 * Planetary imaging
 
-Benefits:
-
-* Works in daylight
-* No dependency on stars
-* Highest tracking accuracy
-
 ### Comet / Minor Body tracking mode
 
 Use this mode when guiding on stars while tracking a moving object.
@@ -85,16 +79,12 @@ With custom tracking rates:
 * The mount follows the true motion of the Sun or Moon
 * Drift is minimized
 * Frame to frame alignment improves
+* Reduced drift during long sequences and less frequent guiding corrections
 
-Lunar mosaics:
+Lunar (and solar) mosaics:
 
-* Built in lunar rate is often not precise enough
-* Custom rates provide significantly better stability and stitching accuracy
-
-Solar mosaics:
-
+* Built in mount lunar/solar rate is often not precise enough
 * Improved alignment across tiles
-* Reduced drift during long sequences
 
 ## Key improvements over the Comet Tool
 
@@ -105,17 +95,11 @@ The tool uses:
 * dRA × cos(Dec)
 * d(Dec)/dt
 
-These are exactly the values provided by JPL Horizons.
-
-No conversion is required when copying data from Horizons.
+These are exactly the values provided by JPL Horizons. No conversion is required when copying data from Horizons.
 
 ### Direct mount rate control
 
-Unlike the Comet Tool, this feature can:
-
-* Apply rates directly to the mount tracking
-* Not just modify guiding corrections
-
+Unlike the Comet Tool, this feature can apply tracking rates directly to the mount (currently limited to ASCOM mounts).
 This is essential for solar, lunar, and planetary guiding.
 
 ### Better suited for extended objects
@@ -138,10 +122,6 @@ Use the following fields:
 
 * dRA*cosD/dt
 * d(DEC)/dt
-
-Units:
-
-* arcseconds per hour
 
 These values can be entered directly into the tool.
 
