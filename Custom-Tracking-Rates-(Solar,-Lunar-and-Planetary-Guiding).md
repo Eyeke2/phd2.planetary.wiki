@@ -9,6 +9,8 @@ The Custom Tracking Rates feature allows PHD2 to apply precise RA and Dec tracki
 
 This feature provides a clearer and more flexible alternative to the built in Comet Tool, while improving tracking accuracy for non stellar targets.
 
+<img width="218" height="385" alt="image" src="https://github.com/user-attachments/assets/afb55bf0-4ffd-4ee7-9fcc-578ff97ba752" />
+
 ## Why use custom tracking rates
 
 Standard mount tracking modes (sidereal, solar, lunar) are only approximations:
