@@ -132,7 +132,7 @@ These values can be entered directly into the tool.
 * When guiding on stars, use Comet / Minor Body mode
 * Do not use direct mount rate mode when guiding on stars
 
-** RA Rate Sign Conventions
+## RA Rate Sign Conventions
 
 Some mounts and/or ASCOM drivers do not strictly follow the ASCOM specification for the RA rate sign convention. As noted in the ASCOM documentation itself, the definition of RA rate can be somewhat confusing, and in practice some implementations use an inverted sign.
 
