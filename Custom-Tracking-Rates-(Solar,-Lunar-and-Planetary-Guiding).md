@@ -50,7 +50,7 @@ Recommended for:
 
 ## Solar and Lunar imaging
 
-Custom tracking rates provide a significant improvement for any solar or lunar imaging, including:
+Custom tracking rates provide a significant improvement for lunar imaging, where the required corrections are relatively large. Solar imaging can also benefit, typically with a more moderate improvement in guiding performance. Use cases:
 
 * Full disk imaging
 * High resolution surface detail
