@@ -1,3 +1,5 @@
+# Custom Tracking Rates (Solar, Lunar and Planetary Guiding)
+
 ## Overview
 
 The Custom Tracking Rates feature allows PHD2 to apply precise RA and Dec tracking rates directly to the mount, enabling accurate guiding on extended solar system objects such as:
@@ -11,13 +13,7 @@ This feature provides a clearer and more flexible alternative to the built in Co
 
 <img width="436" height="769" alt="image" src="https://github.com/user-attachments/assets/703dc94c-b589-4a82-8b71-a3c490e4242d" />
 
-## Why use custom tracking rates
-
-Standard mount tracking modes (sidereal, solar, lunar) are only approximations:
-
-* Solar and lunar motion varies continuously
-* Planetary motion is not covered by mount tracking modes
-* Built in rates are often not accurate enough for long sessions
+Standard mount tracking modes (sidereal, solar, lunar) are only approximations. Solar and lunar motion varies continuously, planetary motion is not covered, and built in rates are often not accurate enough for long sessions.
 
 Using custom rates allows you to:
 
@@ -31,34 +27,30 @@ Using custom rates allows you to:
 
 Use this mode when guiding directly on the target with no stars involved.
 
-How it works:
-
 * RA and Dec rates are applied directly to the mount
 * PHD2 tracks surface features on the object
 * The mount follows the true motion of the target
 
-Use for:
+Recommended for:
 
-* Solar imaging (full disk or surface detail)
-* Lunar imaging (full disk, detail, mosaics)
+* Solar imaging (full disk and surface detail)
+* Lunar imaging (full disk, high resolution, mosaics)
 * Planetary imaging
 
 ### Comet / Minor Body tracking mode
 
 Use this mode when guiding on stars while tracking a moving object.
 
-How it works:
-
 * PHD2 continues guiding on stars
 * Tracking rates shift the mount motion relative to sidereal
 * The target stays fixed in the frame
 * Stars are naturally elongated
 
-Use for:
+Recommended for:
 
 * Comet imaging with stellar guiding
 
-## Solar and Lunar imaging advantages
+## Solar and Lunar imaging
 
 Custom tracking rates provide a significant improvement for any solar or lunar imaging, including:
 
@@ -66,84 +58,54 @@ Custom tracking rates provide a significant improvement for any solar or lunar i
 * High resolution surface detail
 * Large mosaics
 
-Built in mount solar and lunar tracking rates are approximate and can introduce small drift over time.
+Built in mount solar and lunar tracking rates are approximate and can introduce small drift that accumulates over time. This becomes noticeable during long captures, at high focal lengths, and when building mosaics.
 
-Why it matters:
-
-* Drift accumulates during long captures
-* Misalignment becomes visible at high focal lengths
-* Mosaic stitching becomes more difficult
-
-With custom tracking rates:
+Using custom tracking rates:
 
 * The mount follows the true motion of the Sun or Moon
-* Drift is minimized
+* Drift is minimized over time
 * Frame to frame alignment improves
-* Reduced drift during long sequences and less frequent guiding corrections
+* Reduced drift during long sequences and fewer guiding corrections
 
-Lunar (and solar) mosaics:
+For mosaics in particular:
 
-* Built in mount lunar/solar rate is often not precise enough
-* Improved alignment across tiles
+* Built in lunar and solar rates are often not precise enough
+* Custom rates improve positional stability and alignment across tiles
+* Results in cleaner and more consistent stitching
 
-## Key improvements over the Comet Tool
+## Comparison with Comet Tool
 
-### Clear RA rate handling
+This feature partially overlaps with the Comet Tool but provides a clearer and more flexible workflow.
 
-The tool uses:
+* Uses dRA × cos(Dec) and d(Dec)/dt values directly, matching JPL Horizons output
+* No conversion is required when copying data from Horizons
+* Can apply rates directly to mount tracking (currently limited to ASCOM mounts)
+* Adds a dedicated mode for non stellar guiding (Sun, Moon, planets)
 
-* dRA × cos(Dec)
-* d(Dec)/dt
+The Comet Tool remains useful for stellar guiding workflows, while this feature extends support to direct guiding on extended objects.
 
-These are exactly the values provided by JPL Horizons. No conversion is required when copying data from Horizons.
-
-### Direct mount rate control
-
-Unlike the Comet Tool, this feature can apply tracking rates directly to the mount (currently limited to ASCOM mounts).
-This is essential for solar, lunar, and planetary guiding.
-
-### Better suited for extended objects
-
-The Comet Tool is designed for stellar guiding workflows.
-
-This feature adds:
-
-* A dedicated mode for non stellar guiding
-* Improved stability when tracking large objects
-* Better integration with solar and lunar guiding
-
-## Using JPL Horizons
+## Using JPL Horizons and notes
 
 Ephemeris data can be obtained from:
-
 https://ssd.jpl.nasa.gov/horizons/
 
-Use the following fields:
+Use:
 
 * dRA*cosD/dt
 * d(DEC)/dt
 
 These values can be entered directly into the tool.
 
-## Important notes
+Keep in mind:
 
 * Rates are valid only for the selected target and corresponding UTC time
 * For long sessions, update rates periodically
 * When guiding on stars, use Comet / Minor Body mode
 * Do not use direct mount rate mode when guiding on stars
+* Support for custom tracking rates depends on the mount ASCOM driver
 
-## RA Rate Sign Conventions
-
-Some mounts and/or ASCOM drivers do not strictly follow the ASCOM specification for the RA rate sign convention. As noted in the ASCOM documentation itself, the definition of RA rate can be somewhat confusing, and in practice some implementations use an inverted sign.
-
-In such cases, applying a custom RA tracking rate (for example from JPL Horizons or similar sources) may result in an unexpected or excessive drift in the image.
-
-If you observe this behavior:
-
-Try reversing the sign of the RA rate value (i.e., multiply by -1) and reapply it.
-This will often correct the drift if the mount or driver internally interprets the sign differently than expected.
-
-This issue is mount/driver dependent, so behavior may vary between systems.
+## IMPORTANT NOTE:
+_**Some mounts and ASCOM drivers may not follow the same RA rate sign convention. If applying a custom RA rate results in unexpected or excessive drift, try reversing the sign of the RA value. This behavior is mount dependent. High end mounts typically implement the ASCOM convention correctly, so no sign inversion is required for RA. Note that this applies only to the RA rate. The DEC rate sign should not be reversed.**_
 
 ## Summary
 
@@ -151,8 +113,9 @@ Custom Tracking Rates provide:
 
 * A clearer alternative to the Comet Tool
 * Direct compatibility with JPL Horizons
-* Improved tracking accuracy for solar, lunar, and planetary imaging
-* Better results for long captures and mosaics
+* Significantly improved lunar guiding, especially for mosaics
+* Additional benefits for solar and planetary imaging
+* Better stability and reduced drift during long captures
 
 ## Recommended workflow
 
@@ -160,4 +123,4 @@ Solar / Lunar / Planetary imaging:
 * Apply custom mount track rates
 
 Comet imaging (with stars):
-* Comet / Minor Body tracking mode
+* Use Comet / Minor Body tracking mode
