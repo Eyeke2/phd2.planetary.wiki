@@ -1,5 +1,3 @@
-# Custom Tracking Rates (Solar, Lunar and Planetary Guiding)
-
 ## Overview
 
 The Custom Tracking Rates feature allows PHD2 to apply precise RA and Dec tracking rates directly to the mount, enabling accurate guiding on extended solar system objects such as:
