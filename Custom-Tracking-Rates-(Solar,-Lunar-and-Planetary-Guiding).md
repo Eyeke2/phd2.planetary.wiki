@@ -132,6 +132,19 @@ These values can be entered directly into the tool.
 * When guiding on stars, use Comet / Minor Body mode
 * Do not use direct mount rate mode when guiding on stars
 
+** RA Rate Sign Conventions
+
+Some mounts and/or ASCOM drivers do not strictly follow the ASCOM specification for the RA rate sign convention. As noted in the ASCOM documentation itself, the definition of RA rate can be somewhat confusing, and in practice some implementations use an inverted sign.
+
+In such cases, applying a custom RA tracking rate (for example from JPL Horizons or similar sources) may result in an unexpected or excessive drift in the image.
+
+If you observe this behavior:
+
+Try reversing the sign of the RA rate value (i.e., multiply by -1) and reapply it.
+This will often correct the drift if the mount or driver internally interprets the sign differently than expected.
+
+This issue is mount/driver dependent, so behavior may vary between systems.
+
 ## Summary
 
 Custom Tracking Rates provide:
