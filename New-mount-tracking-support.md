@@ -105,7 +105,7 @@ Keep in mind:
 * Support for custom tracking rates depends on the mount ASCOM driver
 
 ## IMPORTANT NOTE:
-_**Some mounts and ASCOM drivers may not follow the same RA rate sign convention. If applying a rate results in unexpected or excessive drift, try reversing the sign of the RA value. This behavior is mount dependent.**_
+_**Some mounts and ASCOM drivers may not follow the same RA rate sign convention. If applying a custom RA rate results in unexpected or excessive drift, try reversing the sign of the RA value. This behavior is mount dependent. High end mounts typically implement the ASCOM convention correctly, so no sign inversion is required for RA. Note that this applies only to the RA rate. The DEC rate sign should not be reversed.**_
 
 ## Summary
 
