@@ -104,7 +104,7 @@ Keep in mind:
 * Do not use direct mount rate mode when guiding on stars
 * Support for custom tracking rates depends on the mount ASCOM driver
 
-Some mounts and ASCOM drivers may not follow the same RA rate sign convention. If applying a rate results in unexpected or excessive drift, try reversing the sign of the RA value. This behavior is mount dependent.
+**_Some mounts and ASCOM drivers may not follow the same RA rate sign convention. If applying a rate results in unexpected or excessive drift, try reversing the sign of the RA value. This behavior is mount dependent._**
 
 ## Summary
 
